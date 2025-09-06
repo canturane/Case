@@ -1,0 +1,14 @@
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\bin\Debug\net9.0\PusulaTalentCase.exe
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\bin\Debug\net9.0\PusulaTalentCase.deps.json
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\bin\Debug\net9.0\PusulaTalentCase.runtimeconfig.json
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\bin\Debug\net9.0\PusulaTalentCase.dll
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\bin\Debug\net9.0\PusulaTalentCase.pdb
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.AssemblyInfoInputs.cache
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.AssemblyInfo.cs
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.csproj.CoreCompileInputs.cache
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.dll
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\refint\PusulaTalentCase.dll
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.pdb
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\PusulaTalentCase.genruntimeconfig.cache
+C:\Users\Salih\Desktop\PusulaTalentCase\PusulaTalentCase\obj\Debug\net9.0\ref\PusulaTalentCase.dll
